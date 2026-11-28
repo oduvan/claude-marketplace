@@ -138,21 +138,31 @@ things:
   how each use went. It also reads the pipeline run summaries on Lyabah
   Service when that connector is available.
 
-It writes `reviews/YYYY-MM-DD.md` and opens a pull request with it:
+It opens a pull request that changes the skills:
 
-- updates to copied skills, each marked Take, Adapt or Skip with the reason;
-- ideas from related skills, and new upstream skills that fit `focus`;
-- how often each skill was used and how it went;
-- edits the skills here need, as exact text;
-- new skills, rules or hooks worth building, from work that was repeated.
+- Each upstream change worth having is made to our copy. The copy is taken
+  again from upstream, our recorded local changes are made again, and the
+  skill's `commit` in `upstream.json` moves to the new upstream commit.
+- Ideas from related upstream skills are added to our skills.
+- Each plugin whose skills changed gets a new patch version.
 
-The report in this public repository names skills and kinds of work only. It
-holds no project names, file paths, code or prompts. The details that name
-projects go to `~/.claude/marketplace-review/` on the owner's machine.
+The pull request description explains each change, with its verdict (Take or
+Adapt) and the reason. It also lists what was skipped and why, and the
+suggestions that need the owner's decision: new upstream skills that fit
+`focus`, edits that the sessions show our skills need, and new skills, rules
+or hooks worth building. There is no report file. When no skill changed, no
+pull request is opened.
 
-The run changes no skill. It moves `watch[].commit` to the commits it read,
-so merging the pull request marks the review as read. A skill's own `commit`
-moves only when its update is taken, by hand, in a separate change.
+The description names skills and kinds of work only. It holds no project
+names, file paths, code or prompts. The details that name projects go to
+`~/.claude/marketplace-review/` on the owner's machine.
+
+The run also moves `watch[].commit` to the commits it read, so merging the
+pull request accepts the changes and marks the review as read.
+
+A scheduled task can run the review in a Claude Code cloud session, for
+example every week with `days=7`. A cloud container has no transcripts of
+the owner's sessions, so such a run does the upstream part only.
 
 ### Licenses
 
