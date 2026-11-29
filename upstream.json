@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-18",
+  "reviewed": "2026-11-28",
   "focus": [
     "Development tooling and workflow for Claude Code",
     "Websites and web games, with three.js as the game engine",
@@ -52,12 +52,22 @@
       "repo": "affaan-m/ECC",
       "skill": "rust-patterns",
       "reason": "Textbook content the model already knows."
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "skill": "accessibility-engineering",
+      "reason": "Its audit needs @axe-core/cli and pa11y fetched through npx, and it sends new UI work to the frontend-ui-engineering skill, which is not here."
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "skill": "ui-canvas",
+      "reason": "Needs ECC's local canvas server script, which lives outside the skill folder."
     }
   ],
   "watch": [
     {
       "repo": "mattpocock/skills",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
       "license": "MIT"
     },
     {
@@ -67,12 +77,12 @@
     },
     {
       "repo": "addyosmani/agent-skills",
-      "commit": "39b723ceebf81474d0557c1fecd01eddab585563",
+      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
       "license": "MIT"
     },
     {
       "repo": "affaan-m/ECC",
-      "commit": "3f14a103a8694e51c1df9a806217a6d0b5f7a6f7",
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
       "license": "MIT"
     },
     {
@@ -185,14 +195,8 @@
       "skill": "security-and-hardening",
       "repo": "addyosmani/agent-skills",
       "path": "skills/security-and-hardening",
-      "extra_paths": [
-        "references/security-checklist.md"
-      ],
-      "commit": "39b723ceebf81474d0557c1fecd01eddab585563",
-      "changes": [
-        "references/security-checklist.md: copied from the upstream file references/security-checklist.md at the repo root.",
-        "SKILL.md: three paths changed from ../../references/security-checklist.md to references/security-checklist.md."
-      ]
+      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "changes": []
     },
     {
       "plugin": "workflow",
