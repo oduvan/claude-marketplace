@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-12-05",
   "focus": [
     "Development tooling and workflow for Claude Code",
     "Websites and web games, with three.js as the game engine",
@@ -62,12 +62,17 @@
       "repo": "affaan-m/ECC",
       "skill": "ui-canvas",
       "reason": "Needs ECC's local canvas server script, which lives outside the skill folder."
+    },
+    {
+      "repo": "mattpocock/skills",
+      "skill": "perfect-docs",
+      "reason": "Marked in-progress upstream, and it targets a library's public docs site with CI checks, which is not work done here."
     }
   ],
   "watch": [
     {
       "repo": "mattpocock/skills",
-      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
       "license": "MIT"
     },
     {
@@ -77,7 +82,7 @@
     },
     {
       "repo": "addyosmani/agent-skills",
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "license": "MIT"
     },
     {
@@ -87,12 +92,12 @@
     },
     {
       "repo": "anthropics/skills",
-      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "license": "Apache-2.0"
     },
     {
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
       "license": "Apache-2.0"
     },
     {
@@ -166,7 +171,7 @@
       "skill": "grilling",
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grilling",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
       "changes": []
     },
     {
@@ -174,7 +179,7 @@
       "skill": "code-review",
       "repo": "mattpocock/skills",
       "path": "skills/engineering/code-review",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
       "changes": [
         "SKILL.md: specs are read from GitHub issues with the gh CLI. This replaces the /setup-matt-pocock-skills requirement, the tracker-doc reference and the GitLab notation.",
         "SKILL.md: the standards sources include every file in .claude/rules/, with path-scoped files applied only to matching files."
@@ -246,7 +251,7 @@
       "skill": "threejs-scene-setup",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/web-engines/threejs-scene-setup",
-      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
       "changes": []
     },
     {
@@ -254,7 +259,7 @@
       "skill": "threejs-gltf-loading",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/web-engines/threejs-gltf-loading",
-      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
       "changes": []
     },
     {
