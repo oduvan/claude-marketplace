@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-05",
+  "reviewed": "2026-12-12",
   "focus": [
     "Development tooling and workflow for Claude Code",
     "Websites and web games, with three.js as the game engine",
@@ -72,12 +72,12 @@
   "watch": [
     {
       "repo": "mattpocock/skills",
-      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "license": "MIT"
     },
     {
       "repo": "obra/superpowers",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "license": "MIT"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "commit": "38c4a0267b7fc7e454a53186992ba30d209f04ac",
       "license": "Apache-2.0"
     },
     {
@@ -134,7 +134,7 @@
       "skill": "brainstorming",
       "repo": "obra/superpowers",
       "path": "skills/brainstorming",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "changes": [
         "SKILL.md: the two calls to superpowers:writing-plans now call workflow:writing-plans."
       ]
@@ -144,7 +144,7 @@
       "skill": "writing-plans",
       "repo": "obra/superpowers",
       "path": "skills/writing-plans",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "changes": [
         "SKILL.md: removed the line about the superpowers:using-git-worktrees skill, which is not in this marketplace.",
         "SKILL.md: the plan header and the Execution Handoff no longer call superpowers:subagent-driven-development or superpowers:executing-plans, which are not in this marketplace. After the human partner approves the plan, the tasks are implemented in order in the same session."
@@ -155,7 +155,7 @@
       "skill": "tdd",
       "repo": "mattpocock/skills",
       "path": "skills/engineering/tdd",
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "changes": [
         "SKILL.md: removed the paragraph that calls the codebase-design skill, which is not in this marketplace."
       ],
@@ -171,7 +171,7 @@
       "skill": "grilling",
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grilling",
-      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "changes": []
     },
     {
