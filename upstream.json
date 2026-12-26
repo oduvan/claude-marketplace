@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-12",
+  "reviewed": "2026-12-19",
   "focus": [
     "Development tooling and workflow for Claude Code",
     "Websites and web games, with three.js as the game engine",
@@ -72,7 +72,7 @@
   "watch": [
     {
       "repo": "mattpocock/skills",
-      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "license": "MIT"
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "repo": "affaan-m/ECC",
-      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "commit": "f3b439f4c137b8eaca6c733514e3b00314cdb05e",
       "license": "MIT"
     },
     {
@@ -97,7 +97,7 @@
     },
     {
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-      "commit": "38c4a0267b7fc7e454a53186992ba30d209f04ac",
+      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "license": "Apache-2.0"
     },
     {
@@ -179,7 +179,7 @@
       "skill": "code-review",
       "repo": "mattpocock/skills",
       "path": "skills/engineering/code-review",
-      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "changes": [
         "SKILL.md: specs are read from GitHub issues with the gh CLI. This replaces the /setup-matt-pocock-skills requirement, the tracker-doc reference and the GitLab notation.",
         "SKILL.md: the standards sources include every file in .claude/rules/, with path-scoped files applied only to matching files."
@@ -251,7 +251,7 @@
       "skill": "threejs-scene-setup",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/web-engines/threejs-scene-setup",
-      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "changes": []
     },
     {
@@ -259,7 +259,7 @@
       "skill": "threejs-gltf-loading",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/web-engines/threejs-gltf-loading",
-      "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10",
+      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "changes": []
     },
     {
@@ -267,7 +267,7 @@
       "skill": "threejs-materials-lighting",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/web-engines/threejs-materials-lighting",
-      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "changes": []
     },
     {
@@ -275,7 +275,7 @@
       "skill": "game-feel",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/disciplines/game-feel",
-      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "changes": []
     },
     {
@@ -283,7 +283,7 @@
       "skill": "game-ui-ux",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/disciplines/game-ui-ux",
-      "commit": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
       "changes": []
     },
     {
