@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-26",
   "focus": [
     "Development tooling and workflow for Claude Code",
     "Websites and web games, with three.js as the game engine",
@@ -72,7 +72,7 @@
   "watch": [
     {
       "repo": "mattpocock/skills",
-      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "license": "MIT"
     },
     {
@@ -82,28 +82,28 @@
     },
     {
       "repo": "addyosmani/agent-skills",
-      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "license": "MIT"
     },
     {
       "repo": "affaan-m/ECC",
-      "commit": "f3b439f4c137b8eaca6c733514e3b00314cdb05e",
+      "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
       "license": "MIT"
     },
     {
       "repo": "anthropics/skills",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0"
     },
     {
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
       "license": "Apache-2.0"
     },
     {
       "repo": "spf13/go-skills",
-      "commit": "383c2f8916313b7f1260a6d15d92a468e4ecc89e",
-      "license": "MIT"
+      "commit": "050ab39662451d0bba93f9ee01cee163b610e45d",
+      "license": "Apache-2.0"
     }
   ],
   "skills": [
@@ -200,7 +200,7 @@
       "skill": "security-and-hardening",
       "repo": "addyosmani/agent-skills",
       "path": "skills/security-and-hardening",
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "changes": []
     },
     {
