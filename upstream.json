@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-26",
+  "reviewed": "2027-01-02",
   "focus": [
     "Development tooling and workflow for Claude Code",
     "Websites and web games, with three.js as the game engine",
@@ -72,7 +72,7 @@
   "watch": [
     {
       "repo": "mattpocock/skills",
-      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "license": "MIT"
     },
     {
@@ -82,12 +82,12 @@
     },
     {
       "repo": "addyosmani/agent-skills",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "license": "MIT"
     },
     {
       "repo": "affaan-m/ECC",
-      "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "commit": "b8c2d820c62b4581ee36a41ec4604bab0b64c64c",
       "license": "MIT"
     },
     {
@@ -97,12 +97,12 @@
     },
     {
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
-      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
       "license": "Apache-2.0"
     },
     {
       "repo": "spf13/go-skills",
-      "commit": "050ab39662451d0bba93f9ee01cee163b610e45d",
+      "commit": "9b389abc82dc6ce36c8eae1e8488e96bb64df025",
       "license": "Apache-2.0"
     }
   ],
@@ -190,7 +190,7 @@
       "skill": "code-simplification",
       "repo": "addyosmani/agent-skills",
       "path": "skills/code-simplification",
-      "commit": "39b723ceebf81474d0557c1fecd01eddab585563",
+      "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "changes": [
         "SKILL.md: a \"why\" comment inside a function is moved into the comment above the function, class or module, instead of kept in place."
       ]
@@ -200,7 +200,7 @@
       "skill": "security-and-hardening",
       "repo": "addyosmani/agent-skills",
       "path": "skills/security-and-hardening",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "commit": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "changes": []
     },
     {
@@ -251,7 +251,7 @@
       "skill": "threejs-scene-setup",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/web-engines/threejs-scene-setup",
-      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
       "changes": []
     },
     {
@@ -259,7 +259,7 @@
       "skill": "threejs-gltf-loading",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/web-engines/threejs-gltf-loading",
-      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
       "changes": []
     },
     {
@@ -267,7 +267,7 @@
       "skill": "threejs-materials-lighting",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/web-engines/threejs-materials-lighting",
-      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
       "changes": []
     },
     {
@@ -275,7 +275,7 @@
       "skill": "game-feel",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/disciplines/game-feel",
-      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
       "changes": []
     },
     {
@@ -283,7 +283,7 @@
       "skill": "game-ui-ux",
       "repo": "gamedev-skills/awesome-gamedev-agent-skills",
       "path": "skills/disciplines/game-ui-ux",
-      "commit": "47ad654288b1dfa9056d8109af64e0e337e9e4d9",
+      "commit": "1963ef1e45628f2e7ade9acf23ef5f2cb09c0c74",
       "changes": []
     },
     {
